@@ -1,12 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
+    <link rel="stylesheet" href="styles.css">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Könyvtár</title>
+  <meta charset="UTF-8">
+  <title>Könyv nyilvántartó rendszer</title>
+  
 </head>
 <body>
-    <script src="script.js"></script>
+
+  <h1>📚 Könyv nyilvántartó rendszer</h1>
+
+  <!-- Könyv hozzáadása -->
+  <section>
+    <h2>Könyv hozzáadása</h2>
+    <input id="titleInput" placeholder="Könyv címe">
+    <input id="authorInput" placeholder="Szerző">
+    <input id="yearInput" type="number" placeholder="Kiadás éve">
+    <button id="addBookBtn">Könyv hozzáadása</button>
+  </section>
+
+  <!-- Könyv műveletek -->
+  <section>
+    <h2>Könyv műveletek (ID alapján)</h2>
+    <input id="bookIdInput" type="number" placeholder="Könyv azonosító">
+    <div class="button-group">
+      <button id="borrowBookBtn">Kölcsönzés</button>
+      <button id="returnBookBtn">Visszavétel</button>
+      <button id="deleteBookBtn">Törlés</button>
+    </div>
+  </section>
+
+  <!-- Szűrés -->
+  <section>
+    <h2>Szűrés</h2>
+    <input id="authorFilterInput" placeholder="Szerző neve">
+    <div class="button-group">
+      <button id="filterByAuthorBtn">Szerző szerint</button>
+      <button id="availableBooksBtn">Elérhető könyvek</button>
+      <button id="borrowedBooksBtn">Kölcsönzött könyvek</button>
+    </div>
+  </section>
+
+  <!-- Statisztika -->
+  <section class="stats">
+    <h2>Statisztika</h2>
+    <p>Összes könyv száma: <span id="totalBooks">0</span></p>
+    <p>Kölcsönzött könyvek száma: <span id="borrowedBooks">0</span></p>
+  </section>
+
+  <!-- Könyvlista -->
+  <section>
+    <h2>Könyvlista</h2>
+    <ul id="bookList">
+      <li>Példa könyv – Szerző (2020)</li>
+    </ul>
+  </section>
+
+  <script src="script.js"></script>
 </body>
 </html>
